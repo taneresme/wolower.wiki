@@ -5,8 +5,9 @@ In computer programming, an application programming interface (API) is a set of 
 Twitter (/ˈtwɪtər/) is an online news and social networking service where users post and interact with messages, known as "tweets." These messages were originally restricted to 280 characters. Registered users can post tweets, but those who are unregistered can only read them. Users access Twitter through its website interface, Short Message Service (SMS) or mobile device application software ("app"). It was one of the ten most-visited websites and has been described as "the SMS of the Internet".
 
 # Twitter API
-
+Twitter API provides a programming interface for developers who want to prosper their applications with Twitter. It is quite easy to integrate with Twitter by utilizing the features of its API.
 
 ### Further reading
 * [API](https://en.wikipedia.org/wiki/Application_programming_interface)
 * [Twitter](https://en.wikipedia.org/wiki/Twitter)
+* [Twitter API](https://developer.twitter.com/en/docs)
