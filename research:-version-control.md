@@ -1,7 +1,5 @@
 # What is version control?
-Version control systems are a category of software tools that help a software team manage changes to source code over time. Version control software keeps track of every modification to the code in a special kind of database. If a mistake is made, developers can turn back the clock and compare earlier versions of the code to help fix the mistake while minimizing disruption to all team members.
-
-Version control protects source code from both catastrophe and the casual degradation of human error and unintended consequences.
+Version control systems are a category of software tools that help a software team manage changes to source code over time. Version control software keeps track of every modification to the code in a special kind of database. If a mistake is made, developers can turn back the clock and compare earlier versions of the code to help fix the mistake while minimizing disruption to all team members. Version control also protects source code from both catastrophe and the casual degradation of human error and unintended consequences.
 
 Good version control software supports a developer's preferred workflow without imposing one particular way of working. Ideally, it also works on any platform, rather than dictate what operating system or toolchain developers must use. Great version control systems facilitate a smooth and continuous flow of changes to the code rather than the frustrating and clumsy mechanism of file locking - giving the green light to one developer at the expense of blocking the progress of others.
 
@@ -22,4 +20,6 @@ Having a distributed architecture, Git is an example of a DVCS (hence Distribute
 
 It also works well on a wide range of operating systems and IDEs (Integrated Development Environments).
 
-For more imformation please visit [here](https://www.atlassian.com/git/tutorials/what-is-version-control) 
+### Further reading
+* [version control](https://www.atlassian.com/git/tutorials/what-is-version-control)
+* [git workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
