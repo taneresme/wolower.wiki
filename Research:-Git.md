@@ -21,5 +21,5 @@ Having a distributed architecture, Git is an example of a DVCS (hence Distribute
 It also works well on a wide range of operating systems and IDEs (Integrated Development Environments).
 
 ### Further reading
-* [version control](https://www.atlassian.com/git/tutorials/what-is-version-control)
-* [git workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
+* [Version Control](https://www.atlassian.com/git/tutorials/what-is-version-control)
+* [Git Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
