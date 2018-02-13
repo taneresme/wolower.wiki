@@ -7,6 +7,8 @@ Twitter (/ˈtwɪtər/) is an online news and social networking service where use
 # Twitter API
 Twitter API provides a programming interface for developers who want to prosper their applications with Twitter. It is quite easy to integrate with Twitter by utilizing the features of its API.
 
+**This section will be detailed in an accordance with the features required from Twitter API when developing project.**
+
 ### Further reading
 * [API](https://en.wikipedia.org/wiki/Application_programming_interface)
 * [Twitter](https://en.wikipedia.org/wiki/Twitter)
